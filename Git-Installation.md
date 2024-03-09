@@ -38,7 +38,3 @@ And finally:\
 
 ![](https://github.com/Nnika-11/test/blob/main/img/gitInstallationConfig.png)
 </details>
-
-Documentations:\
-[In English](https://git-scm.com/book/en/v2)\
-[На Русском](https://git-scm.com/book/ru/v2)
